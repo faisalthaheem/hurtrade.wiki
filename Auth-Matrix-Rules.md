@@ -1,13 +1,13 @@
 ### # Who needs access on what
 
 trader	
-1. auth
+1. auth exchange
 1. 	own exchange
 1. 	amq.gen*
 1. 	own queues
 	
 dealer	
-1. auth
+1. auth exchange
 1. 	amq.gen*
 1. 	own exchange
 1. 	office exchange
