@@ -33,7 +33,7 @@ Once the connection has been defined the tree view on the left will reflect to s
 
 ![enter image description here](https://rawcdn.githack.com/faisalthaheem/hurtrade/6bd46e4270a8ae6667cb7b3bc9e25213f45893da/docs/imgs/pgadmin-after-connection-to-db.png)
 
-Finally, open the "users" table by navigating to it as shown above in the tree view  on the left and create a new user as shown below. Consider copying the appropriate existing user and changing the username and password fields, dont' forget to assign a new unique id
+Finally, open the "users" table by navigating to it as shown above in the tree view  on the left and create a new user as shown below. Consider copying the appropriate existing user and changing the username and password fields, dont' forget to assign a new unique id, the "useruuid" has to be a guid, please use a service such as [this](https://www.uuidgenerator.net/) to generate one.
 
 ![new user entry](https://rawcdn.githack.com/faisalthaheem/hurtrade/6bd46e4270a8ae6667cb7b3bc9e25213f45893da/docs/imgs/pgadmin-new-user-entry.png)
 
