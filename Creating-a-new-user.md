@@ -17,7 +17,6 @@ After starting the services as defined in [Running HurTrade](https://github.com/
 ![pgAdmin login page](https://rawcdn.githack.com/faisalthaheem/hurtrade/6bd46e4270a8ae6667cb7b3bc9e25213f45893da/docs/imgs/pgadmin-login.png)
 
 The credentials to login to pgAdmin web interface are as follows
-Login with the following credentials
 |Type|Description|
 |--|--|
 |username | u@u.c |
