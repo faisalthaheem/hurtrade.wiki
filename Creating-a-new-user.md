@@ -16,18 +16,26 @@ After starting the services as defined in [Running HurTrade](https://github.com/
 
 ![pgAdmin login page](https://rawcdn.githack.com/faisalthaheem/hurtrade/6bd46e4270a8ae6667cb7b3bc9e25213f45893da/docs/imgs/pgadmin-login.png)
 
-
+The credentials to login to pgAdmin web interface are as follows
 Login with the following credentials
 |Type|Description|
 |--|--|
-|username | postgres |
-|password | faisal123 |
+|username | u@u.c |
+|password | admin |
+
 
 After logging in following screen will be visible and a new connection to the hurtrade pgsql instance needs to be defined, click on create server on the dashboard and give it an appropriate name
 ![Adding new connection](https://rawcdn.githack.com/faisalthaheem/hurtrade/6bd46e4270a8ae6667cb7b3bc9e25213f45893da/docs/imgs/pgadmin-create-server-1.png)
 
 Then, click on Connection and fill in as shown below
 ![connection properties](https://rawcdn.githack.com/faisalthaheem/hurtrade/6bd46e4270a8ae6667cb7b3bc9e25213f45893da/docs/imgs/pgadmin-create-server-2.png)
+
+Use the following credentials to connect to the pgsql db
+|Type|Description|
+|--|--|
+|username | postgres |
+|password | faisal123 |
+
 
 Once the connection has been defined the tree view on the left will reflect to show the database contents
 
